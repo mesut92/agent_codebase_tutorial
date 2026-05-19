@@ -1,5 +1,12 @@
 # Multi-Agent Tutorial
 
+> **Building your own agent project?**
+> Read [`HELP_to_BUILD_an_AGENT_SYSTEM.md`](./HELP_to_BUILD_an_AGENT_SYSTEM.md)
+> first. It captures the architectural rules, common tasks, and every
+> gotcha paid for while putting this stack together — drop it next to
+> Claude (or any AI assistant) and they'll extend the codebase without
+> breaking the design.
+
 A small, fully containerised multi-agent system intended as a teaching
 example. The pieces correspond one-to-one to `plan.txt`:
 
